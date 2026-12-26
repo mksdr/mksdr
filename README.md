@@ -1,3 +1,6 @@
+> Make, Know, Solve, Develop, Refine
+> mksdr
+
 ### ENG
 - 👋 Hi, I’m **@mksdr**. Thank you for visiting my account.
 - 👀 I’m interested in Web Dev.
