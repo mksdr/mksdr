@@ -1,5 +1,4 @@
-> Make, Know, Solve, Develop, Refine
-> mksdr
+> Make, Know, Solve, Develop, Refine<br>mksdr
 
 ### ENG
 - 👋 Hi, I’m **@mksdr**. Thank you for visiting my account.
